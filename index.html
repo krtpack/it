@@ -12,7 +12,7 @@
 <body>
   <iframe id="appFrame" allow="camera"></iframe>
   <script>
-    const GAS_URL = "วาง_URL_WEB_APP_ที่ลงท้ายด้วย_/exec_ตรงนี้";
+    const GAS_URL = "https://script.google.com/a/macros/krtpack.com/s/AKfycby3A1B7CqnmEKu_YSKRPiuKIGc6Yw2Yv4E4WW1dOfKCDiwBxmQJsYlvP2pbI6WX4vJ6/exec";
     const asset = new URLSearchParams(window.location.search).get("asset");
     document.getElementById("appFrame").src = asset
       ? `${GAS_URL}?asset=${encodeURIComponent(asset)}`
