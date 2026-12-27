@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>CMS-Project — IT Asset & Repair</title>
+  <style>
+    html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+    iframe { width: 100%; height: 100%; border: none; display: block; }
+  </style>
+</head>
+<body>
+  <iframe id="appFrame" allow="camera"></iframe>
+  <script>
+    const GAS_URL = "วาง_URL_WEB_APP_ที่ลงท้ายด้วย_/exec_ตรงนี้";
+    const asset = new URLSearchParams(window.location.search).get("asset");
+    document.getElementById("appFrame").src = asset
+      ? `${GAS_URL}?asset=${encodeURIComponent(asset)}`
+      : GAS_URL;
+  </script>
+</body>
+</html>
